@@ -27,7 +27,6 @@ Content:
 - [OpenShift](https://github.com/quarkus-qe/quarkus-test-framework/wiki/6.-Openshift)
 - [Kubernetes](https://github.com/quarkus-qe/quarkus-test-framework/wiki/7.-Kubernetes)
 - [Advanced Quarkus modes](https://github.com/quarkus-qe/quarkus-test-framework/wiki/8.-Advanced-Quarkus-Modes)
-- [Scenario Tracing/Metrics](https://github.com/quarkus-qe/quarkus-test-framework/wiki/9.-Scenario-Tracing-And-Metrics)
 
 Summary of features and compability:
 
